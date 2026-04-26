@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Florent and I'm a developer, from France.</p>
+<p align="left">My name is Rémy and I'm a developer, from France.</p>
 
 ###
 
